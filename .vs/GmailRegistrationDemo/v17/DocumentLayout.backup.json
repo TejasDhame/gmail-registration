@@ -1,0 +1,568 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\controllers\\remotevalidationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\controllers\\remotevalidationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\models\\registrationsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\models\\registrationsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\models\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\models\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\services\\phoneverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\services\\phoneverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\services\\iphoneverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\services\\iphoneverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\services\\iregistrationsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\services\\iregistrationsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\services\\registrationsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\services\\registrationsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step9viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step9viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step8viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step8viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step7viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step7viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step6viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step6viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step5viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step5viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step4viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step4viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step3viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step3viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step2viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step2viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\viewmodels\\step1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\viewmodels\\step1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\data\\gmaildbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\data\\gmaildbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\migrations\\20260109140600_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\migrations\\20260109140600_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\services\\igenerateemailsuggestions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\services\\igenerateemailsuggestions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\services\\generateemailsuggestions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\services\\generateemailsuggestions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\registration\\step2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\registration\\step2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\registration\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\registration\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\registration\\step9.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\registration\\step9.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\registration\\step8.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\registration\\step8.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\registration\\step7.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\registration\\step7.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\registration\\step6.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\registration\\step6.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|c:\\users\\lenovo\\source\\repos\\gmailregistrationdemo\\gmailregistrationdemo\\views\\shared\\_progressbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FF1B3D-BE84-443D-A122-FB9F6C0B1027}|GmailRegistrationDemo\\GmailRegistrationDemo.csproj|solutionrelative:gmailregistrationdemo\\views\\shared\\_progressbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\User.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\User.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:07:20.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\Gender.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Models\\Gender.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\Gender.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Models\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:06:11.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrationSession.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\RegistrationSession.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Models\\RegistrationSession.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\RegistrationSession.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Models\\RegistrationSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:12:02.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAMoBAAAAAAAAAAAcwL4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:01:05.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RemoteValidationController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Controllers\\RemoteValidationController.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Controllers\\RemoteValidationController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Controllers\\RemoteValidationController.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Controllers\\RemoteValidationController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:24:34.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Program.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Program.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:48:29.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhoneVerification.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\PhoneVerification.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Services\\PhoneVerification.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\PhoneVerification.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Services\\PhoneVerification.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwDwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:17:16.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPhoneVerification.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\IPhoneVerification.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Services\\IPhoneVerification.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\IPhoneVerification.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Services\\IPhoneVerification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:16:38.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T10:14:59.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRegistrationSessionService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\IRegistrationSessionService.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Services\\IRegistrationSessionService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\IRegistrationSessionService.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Services\\IRegistrationSessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:12:16.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegistrationSessionService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\RegistrationSessionService.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Services\\RegistrationSessionService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\RegistrationSessionService.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Services\\RegistrationSessionService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwFUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:14:41.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Step9ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step9ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step9ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step9ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step9ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:48:17.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Step8ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step8ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step8ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step8ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step8ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:46:49.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Step7ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step7ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step7ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step7ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step7ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:45:32.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Step6ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step6ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step6ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step6ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step6ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:43:38.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Step5ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step5ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step5ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step5ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step5ViewModel.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwDgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:33:30.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Step4ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step4ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step4ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step4ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step4ViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:32:11.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Step3ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step3ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step3ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step3ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step3ViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:31:13.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Step2ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step2ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step2ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step2ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step2ViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:21:12.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Step1ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step1ViewModel.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\ViewModels\\Step1ViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\ViewModels\\Step1ViewModel.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\ViewModels\\Step1ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:17:49.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GmailDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Data\\GmailDBContext.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Data\\GmailDBContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Data\\GmailDBContext.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Data\\GmailDBContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:51:24.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IGenerateEmailSuggestions.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\IGenerateEmailSuggestions.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Services\\IGenerateEmailSuggestions.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\IGenerateEmailSuggestions.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Services\\IGenerateEmailSuggestions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:15:23.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260109140600_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Migrations\\20260109140600_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Migrations\\20260109140600_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Migrations\\20260109140600_InitialCreate.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Migrations\\20260109140600_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:06:00.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\appsettings.json",
+              "RelativeToolTip": "GmailRegistrationDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T16:45:33.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GenerateEmailSuggestions.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\GenerateEmailSuggestions.cs",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Services\\GenerateEmailSuggestions.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Services\\GenerateEmailSuggestions.cs",
+              "RelativeToolTip": "GmailRegistrationDemo\\Services\\GenerateEmailSuggestions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:16:05.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Registration\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Dashboard.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Registration\\Dashboard.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:16:21.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Step2.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step2.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Registration\\Step2.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step2.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Registration\\Step2.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:27:32.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Step6.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step6.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Registration\\Step6.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step6.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Registration\\Step6.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:12:26.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Step7.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step7.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Registration\\Step7.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step7.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Registration\\Step7.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:13:26.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Step8.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step8.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Registration\\Step8.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step8.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Registration\\Step8.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:14:06.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Step9.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step9.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Registration\\Step9.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Registration\\Step9.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Registration\\Step9.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:14:43.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:17:25.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_ProgressBar.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Shared\\_ProgressBar.cshtml",
+              "RelativeDocumentMoniker": "GmailRegistrationDemo\\Views\\Shared\\_ProgressBar.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\GmailRegistrationDemo\\GmailRegistrationDemo\\Views\\Shared\\_ProgressBar.cshtml",
+              "RelativeToolTip": "GmailRegistrationDemo\\Views\\Shared\\_ProgressBar.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:48:30.944Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
